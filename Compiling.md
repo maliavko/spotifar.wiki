@@ -8,3 +8,6 @@ Windows is the only supported platform, just to avoid confusions. In the followi
 - Cargo
 ### Sources
 # Compiling
+### Far Manager
+### Librespot
+### Spotifar
